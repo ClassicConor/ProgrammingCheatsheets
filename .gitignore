@@ -1,0 +1,4 @@
+.DS_Store
+
+# Temporary files Excel makes while a workbook is open
+~$*
